@@ -1,0 +1,11 @@
+{
+  "theme": "dark",
+  "font_size": 13,
+  "opacity": 0.9,
+  "mode": "detailed",
+  "show_confidence": true,
+  "always_on_top": true,
+  "position": "top-right",
+  "audio_device": null,
+  "auto_save": true
+}

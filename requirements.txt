@@ -1,0 +1,38 @@
+# Core
+pyaudio==0.2.14
+python-dotenv==1.0.0
+
+# AI/LLM
+groq==0.4.2
+httpx<0.28
+
+# RAG - Enhanced
+sentence-transformers==2.3.1
+chromadb==0.4.22
+pypdf==3.17.4
+python-docx==1.1.0
+rank-bm25==0.2.2  # Hybrid search
+torch>=2.0.0  # For cross-encoder
+
+# UI
+customtkinter==5.2.1
+pillow==10.2.0
+pynput==1.7.6
+pygments==2.17.2  # Syntax highlighting
+pywin32==306
+
+# Audio Enhancement
+noisereduce==3.0.0
+scipy==1.11.4
+
+# Utilities
+numpy==1.24.3
+psutil==5.9.8
+diskcache==5.6.3  # Response caching
+hf_xet
+
+# System Tray Icon
+pystray 
+pillow
+
+
